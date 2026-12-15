@@ -1,13 +1,13 @@
 {% set name = "insightface" %}
-{% set version = "1.0.1" %}
+{% set version = "2.2" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/insightface-{{ version }}.tar.gz
-  sha256: 27af24891bbba470cb3573b366a0fcca8989fc8503c9f8f281e8cba6fd716075
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/insightface-{{ version }}.tar.gz
+  sha256: 05f2f9b99f52526a1ac2fda0fe495456d544a88b6f299e354b7a358af20a28f5
 
 build:
   entry_points:
